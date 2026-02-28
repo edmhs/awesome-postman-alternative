@@ -247,3 +247,15 @@ Contributions are welcome! Please feel free to submit a Pull Request to add more
 ## License
 
 This repository is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 15. Spiderhash
+
+**Website:** [https://spiderhash.io](https://spiderhash.io)
+
+Spiderhash is a webhook debugging and request inspection tool for capturing, replaying, and troubleshooting webhook/API callback traffic during integrations.
+
+### Key Features:
+- 🪝 Dedicated webhook request capture and inspection
+- 🔁 Replay support for webhook debugging and incident reproduction
+- 🧪 Useful for validating callback payloads and delivery behavior
+- 📡 Fast endpoint setup for integration testing workflows
